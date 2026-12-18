@@ -2,6 +2,8 @@
 
 Indian housing societies run maintenance on WhatsApp: residents message the manager or a group, the manager forwards it to a plumber, and nobody can say how long anything took. Society Desk gives the society one WhatsApp number. Every complaint sent to it becomes a ticket: it is classified (category, priority, one-line summary), given a deadline by priority, and sent to the vendor for that trade. The vendor replies START and DONE from their own WhatsApp, the resident is told at each step, and the office sees a live SLA dashboard.
 
+![society-desk demo](docs/demo.gif)
+
 ## Features
 
 - **WhatsApp intake:** a WhatsApp Cloud API webhook, signed by Meta and checked against the app secret. Each text message from a resident opens a ticket, filed against their flat when the phone is in the resident directory. A photo or voice note gets one reply asking for text. Meta's redeliveries are deduplicated by message id.
